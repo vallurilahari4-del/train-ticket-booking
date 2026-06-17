@@ -53,6 +53,9 @@ function App() {
 
   return (
     <div>
+      <div>
+        
+      </div>
       {(userType1 == "2" || userType1 == "3") ?
         <NavBar />
         :
